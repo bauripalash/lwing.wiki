@@ -3,6 +3,6 @@ Here you can found how to use [lwing.ml](https://lwing.ml). With Lwing you can s
 
 ## Index
 * [Introduction](#)
-* [Installing](#)
+* [Installing](https://github.com/bauripalash/lwing/wiki/Installing)
 * [Styling Text](#)
 * [Sharing Texts](#)
