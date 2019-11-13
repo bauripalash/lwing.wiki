@@ -5,4 +5,4 @@ Here you can found how to use [lwing.ml](https://lwing.ml). With Lwing you can s
 * [Introduction](#)
 * [Installing](https://github.com/bauripalash/lwing/wiki/Installing)
 * [Styling Text](https://github.com/bauripalash/lwing/wiki/Styling-Text)
-* [Sharing Texts](https://github.com/bauripalash/lwing/wiki/Sharing-Text)
+* [Sharing Texts](https://github.com/bauripalash/lwing/wiki/Sharing-Texts)
