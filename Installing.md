@@ -1,5 +1,5 @@
 # Installing Lwing
-Lwing is a Progressive Web Application, so you don't need to install it like any other applications.
+Lwing is a Progressive Web Application, so you don't need to install it like any other applications to use it, you can always visit <https://lwing.ml> and use it from Web Browser, but to get more native feel you can install it following the steps below!
 
 ## On Android
 ### Chrome (Recommended)
